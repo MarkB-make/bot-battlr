@@ -1,0 +1,100 @@
+{
+  "bots": [
+    {
+      "id": 101,
+      "name": "wHz-93",
+      "health": 94,
+      "damage": 20,
+      "armor": 63,
+      "bot_class": "Support",
+      "catchphrase": "1010010101001101100011000111101",
+      "avatar_url": "https://robohash.org/nostrumrepellendustenetur.png?size=300x300&set=set1",
+      "created_at": "2018-10-02T19:55:10.800Z",
+      "updated_at": "2018-10-02T19:55:10.800Z"
+    },
+    {
+      "id": 102,
+      "name": "RyM-66",
+      "health": 86,
+      "damage": 36,
+      "armor": 77,
+      "bot_class": "Medic",
+      "catchphrase": "0110011100000100011110100110011000011001",
+      "avatar_url": "https://robohash.org/quidemconsequaturaut.png?size=300x300&set=set1",
+      "created_at": "2018-10-02T19:55:10.827Z",
+      "updated_at": "2018-10-02T19:55:10.827Z"
+    },
+    {
+      "id": 103,
+      "name": "ALPHA-5",
+      "health": 78,
+      "damage": 45,
+      "armor": 82,
+      "bot_class": "Defender",
+      "catchphrase": "Beep boop, let's fight!",
+      "avatar_url": "https://robohash.org/utexercitationemconsequatur.png?size=300x300&set=set1",
+      "created_at": "2018-10-02T19:55:10.850Z",
+      "updated_at": "2018-10-02T19:55:10.850Z"
+    },
+    {
+      "id": 104,
+      "name": "BETA-7",
+      "health": 91,
+      "damage": 28,
+      "armor": 70,
+      "bot_class": "Support",
+      "catchphrase": "Let's make this quick",
+      "avatar_url": "https://robohash.org/voluptatemut.png?size=300x300&set=set1",
+      "created_at": "2018-10-02T19:55:10.873Z",
+      "updated_at": "2018-10-02T19:55:10.873Z"
+    },
+    {
+      "id": 105,
+      "name": "GAMMA-12",
+      "health": 88,
+      "damage": 50,
+      "armor": 60,
+      "bot_class": "Attacker",
+      "catchphrase": "Ready to rumble!",
+      "avatar_url": "https://robohash.org/doloremaximenecessitatibus.png?size=300x300&set=set1",
+      "created_at": "2018-10-02T19:55:10.896Z",
+      "updated_at": "2018-10-02T19:55:10.896Z"
+    },
+    {
+      "id": 106,
+      "name": "DELTA-8",
+      "health": 95,
+      "damage": 15,
+      "armor": 88,
+      "bot_class": "Defender",
+      "catchphrase": "Standing strong!",
+      "avatar_url": "https://robohash.org/quisquamratione.png?size=300x300&set=set1",
+      "created_at": "2018-10-02T19:55:10.919Z",
+      "updated_at": "2018-10-02T19:55:10.919Z"
+    },
+    {
+      "id": 107,
+      "name": "EPSILON-3",
+      "health": 82,
+      "damage": 60,
+      "armor": 50,
+      "bot_class": "Attacker",
+      "catchphrase": "Destruction incoming!",
+      "avatar_url": "https://robohash.org/temporemodoperis.png?size=300x300&set=set1",
+      "created_at": "2018-10-02T19:55:10.942Z",
+      "updated_at": "2018-10-02T19:55:10.942Z"
+    },
+    {
+      "id": 108,
+      "name": "ZETA-10",
+      "health": 89,
+      "damage": 32,
+      "armor": 75,
+      "bot_class": "Medic",
+      "catchphrase": "Healing in progress",
+      "avatar_url": "https://robohash.org/voluptatibusquia.png?size=300x300&set=set1",
+      "created_at": "2018-10-02T19:55:10.965Z",
+      "updated_at": "2018-10-02T19:55:10.965Z"
+    }
+  ]
+}
