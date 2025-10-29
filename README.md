@@ -75,3 +75,4 @@ bot-battlr/
 - Handling user clicks and events
 - Conditional rendering
 - Array operations (map, filter, reduce)
+# bot-battlr
